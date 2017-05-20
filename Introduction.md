@@ -47,7 +47,11 @@ $first_query_result->setLastInsertId(12)->attach();
 
 //Define response to second expected query, which will be a SELECT
 $second_query_result = Wye::makeResult();
-$second_query_result->addRow(['id' => 12, 'type' => 'Pumper', 'apparatus' => 'Engine 7'])->attach();
+$second_query_result->addRow([
+    'id' => 12,
+    'type' => 'Pumper',
+    'apparatus' => 'Engine 7'
+])->attach();
 ```
 
 > **NOTE:** Always `attach()` your results, otherwise they will not be used.
