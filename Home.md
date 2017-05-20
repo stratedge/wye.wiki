@@ -5,7 +5,7 @@
 [![Total Downloads](https://poser.pugx.org/stratedge/wye/downloads)](https://packagist.org/packages/stratedge/wye)
 [![License](https://poser.pugx.org/stratedge/wye/license)](https://packagist.org/packages/stratedge/wye)
 
-A library that makes unit testing database-driven code in PHP a breeze. Mock query results and inspect executed statements.
+A library that makes unit testing database-driven code in PHP a breeze. Mock the native PDO class, define query results, and inspect executed statements.
 
 "[In firefighting a] hose appliance used for splitting one line into two discharges. Often a gated wye is used to allow and disallow water flow through the two separate discharges." - [https://en.wikipedia.org/wiki/Glossary\_of\_firefighting\_equipment#Wye](https://en.wikipedia.org/wiki/Glossary\_of\_firefighting\_equipment#Wye)
 
