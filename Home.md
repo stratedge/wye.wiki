@@ -31,6 +31,7 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock que
             * [Add Multiple Rows](../Defining-Results#add-multiple-rows-1)
     * [Set Last-Insert-ID]
     * [Overrive Row Count]
+3. [Todo & Roadmap]
 
 [Introduction]: ../Introduction
 [Installation]:../Introduction#installation
@@ -49,3 +50,5 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock que
 [As Indexed Array with Defined Columns]: ../Defining-Results#as-indexed-array-with-defined-columns
 [Set Last-Insert-ID]: ../Defining-Results#set-last-insert-id
 [Overrive Row Count]: ../Defining-Results#overrive-row-count
+
+[Todo & Roadmap]: ../Todo-&-Roadmap
