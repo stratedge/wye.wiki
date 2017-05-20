@@ -33,7 +33,7 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock que
     * [Overrive Row Count]
 3. [Todo & Roadmap]
 
-[Introduction]: ../Introduction
+[Introduction]: Introduction
 [Installation]:../Introduction#installation
 [Basic Usage]: ../Introduction#basic-usage
 [1. Replace Native PDO]: ../Introduction#1-replace-native-pdo
