@@ -24,31 +24,31 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock que
     * [Attaching A Result]
     * [Adding Rows To Result]
         * [As Associative Array]
-            * [Add Single Row](../Defining-Results#add-single-row)
-            * [Add Multiple Rows](../Defining-Results#add-multiple-rows)
+            * [Add Single Row](Defining-Results#add-single-row)
+            * [Add Multiple Rows](Defining-Results#add-multiple-rows)
         * [As Indexed Array with Defined Columns]
-            * [Add Single Row](../Defining-Results#add-single-row-1)
-            * [Add Multiple Rows](../Defining-Results#add-multiple-rows-1)
+            * [Add Single Row](Defining-Results#add-single-row-1)
+            * [Add Multiple Rows](Defining-Results#add-multiple-rows-1)
     * [Set Last-Insert-ID]
     * [Overrive Row Count]
 3. [Todo & Roadmap]
 
 [Introduction]: Introduction
-[Installation]:../Introduction#installation
-[Basic Usage]: ../Introduction#basic-usage
-[1. Replace Native PDO]: ../Introduction#1-replace-native-pdo
-[2. Define Query Results]: ../Introduction#2-define-query-results
-[3. Execute Your Queries]: ../Introduction#3-execute-your-queries
-[4. Inspect Executed Queries]: ../Introduction#4-inspect-executed-queries
-[5. Reset Wye]: ../Introduction#5-reset-wye
+[Installation]: Introduction#installation
+[Basic Usage]: Introduction#basic-usage
+[1. Replace Native PDO]: Introduction#1-replace-native-pdo
+[2. Define Query Results]: Introduction#2-define-query-results
+[3. Execute Your Queries]: Introduction#3-execute-your-queries
+[4. Inspect Executed Queries]: Introduction#4-inspect-executed-queries
+[5. Reset Wye]: Introduction#5-reset-wye
 
-[Defining Results]: ../Defining-Results
-[Creating A Result]: ../Defining-Results#creating-a-result
-[Attaching A Result]: ../Defining-Results#attaching-a-result
-[Adding Rows To Result]: ../Defining-Results#adding-rows-to-result
-[As Associative Array]: ../Defining-Results#as-associative-array
-[As Indexed Array with Defined Columns]: ../Defining-Results#as-indexed-array-with-defined-columns
-[Set Last-Insert-ID]: ../Defining-Results#set-last-insert-id
-[Overrive Row Count]: ../Defining-Results#overrive-row-count
+[Defining Results]: Defining-Results
+[Creating A Result]: Defining-Results#creating-a-result
+[Attaching A Result]: Defining-Results#attaching-a-result
+[Adding Rows To Result]: Defining-Results#adding-rows-to-result
+[As Associative Array]: Defining-Results#as-associative-array
+[As Indexed Array with Defined Columns]: Defining-Results#as-indexed-array-with-defined-columns
+[Set Last-Insert-ID]: Defining-Results#set-last-insert-id
+[Overrive Row Count]: Defining-Results#overrive-row-count
 
-[Todo & Roadmap]: ../Todo-&-Roadmap
+[Todo & Roadmap]: Todo-&-Roadmap
