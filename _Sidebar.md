@@ -1,0 +1,41 @@
+1. [Introduction]
+    * [Installation]
+    * [Basic Usage]
+        * [1. Replace Native PDO]
+        * [2. Define Query Results]
+        * [3. Execute Your Queries]
+        * [4. Inspect Executed Queries]
+        * [5. Reset Wye]
+2. [Defining Results]
+    * [Creating A Result]
+    * [Attaching A Result]
+    * [Adding Rows To Result]
+        * [As Associative Array]
+            * [Add Single Row](Defining-Results#add-single-row)
+            * [Add Multiple Rows](Defining-Results#add-multiple-rows)
+        * [As Indexed Array with Defined Columns]
+            * [Add Single Row](Defining-Results#add-single-row-1)
+            * [Add Multiple Rows](Defining-Results#add-multiple-rows-1)
+    * [Set Last-Insert-ID]
+    * [Overrive Row Count]
+3. [Todo & Roadmap]
+
+[Introduction]: https://github.com/stratedge/wye/wiki/Introduction
+[Installation]: https://github.com/stratedge/wye/wiki/Introduction#installation
+[Basic Usage]: https://github.com/stratedge/wye/wiki/Introduction#basic-usage
+[1. Replace Native PDO]: https://github.com/stratedge/wye/wiki/Introduction#1-replace-native-pdo
+[2. Define Query Results]: https://github.com/stratedge/wye/wiki/Introduction#2-define-query-results
+[3. Execute Your Queries]: https://github.com/stratedge/wye/wiki/Introduction#3-execute-your-queries
+[4. Inspect Executed Queries]: https://github.com/stratedge/wye/wiki/Introduction#4-inspect-executed-queries
+[5. Reset Wye]: https://github.com/stratedge/wye/wiki/Introduction#5-reset-wye
+
+[Defining Results]: https://github.com/stratedge/wye/wiki/Defining-Results
+[Creating A Result]: https://github.com/stratedge/wye/wiki/Defining-Results#creating-a-result
+[Attaching A Result]: https://github.com/stratedge/wye/wiki/Defining-Results#attaching-a-result
+[Adding Rows To Result]: https://github.com/stratedge/wye/wiki/Defining-Results#adding-rows-to-result
+[As Associative Array]: https://github.com/stratedge/wye/wiki/Defining-Results#as-associative-array
+[As Indexed Array with Defined Columns]: https://github.com/stratedge/wye/wiki/Defining-Results#as-indexed-array-with-defined-columns
+[Set Last-Insert-ID]: https://github.com/stratedge/wye/wiki/Defining-Results#set-last-insert-id
+[Overrive Row Count]: https://github.com/stratedge/wye/wiki/Defining-Results#overrive-row-count
+
+[Todo & Roadmap]: https://github.com/stratedge/wye/wiki/Todo-&-Roadmap
