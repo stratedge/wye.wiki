@@ -1,10 +1,8 @@
-# Introduction
-
 Wye is a library that can be used to test database-driven PHP without the need for an actual database. By mocking the core `PDO` and `PDOStatement` classes, Wye allows you to test scenarios with custom-defined query results and inspect information about each executed query.
 
 Setup is quick and easy, and the interface is intuitive.
 
-## Installation
+# Installation
 
 Wye is registered with Packagist and can be installed with Composer. Run the following on the command line:
 
@@ -18,9 +16,9 @@ Once Wye has been included in your project, just make sure to require Composer's
 require_once 'vendor/autoload.php';
 ```
 
-## Basic Usage
+# Basic Usage
 
-### 1. Replace Native PDO
+## 1. Replace Native PDO
 
 In order for Wye to mock the existence of a database, the native PDO must be replaced with Wye's PDO, which extends and implements the interface of its native counterpart. The implementation will vary depending on how your project is architected, but generating a Wye PDO is easy with `Wye::makePDO()`:
 
@@ -36,7 +34,7 @@ $pdo instanceof \PDO; //true
 Database::setConnection($pdo);
 ```
 
-### 2. Define Query Results
+## 2. Define Query Results
 
 Since Wye will take the place of the database, it needs to be told what data to return when queries are executed. The `Result` class makes it super easy to define query results and attach them back to the Wye:
 
@@ -54,7 +52,7 @@ $second_query_result->addRow(['id' => 12, 'type' => 'Pumper', 'apparatus' => 'En
 
 > **NOTE:** Always `attach()` your results, otherwise they will not be used.
 
-### 3. Execute Your Queries
+## 3. Execute Your Queries
 
 Now that Wye is set up with some results, call the code that you wish to test and all the queries executed will skip the database and get results from Wye instead. It's all transparent, your code won't know the difference and will behave like it really was talking to a database.
 
@@ -75,7 +73,7 @@ echo $row->type; //Pumper
 echo $row->apparatus; //Engine 7
 ```
 
-### 4. Inspect Executed Queries
+## 4. Inspect Executed Queries
 
 Wye does more than just stand in for your database - it captures all kinds of information about how your code interacts with the database, too. You can use this information for debugging as well as testing assumptions in unit tests. You could inspect individual query statements, parameter bindings, or transaction information, just to name a few.
 
@@ -105,7 +103,7 @@ $this->assertSame('apparatus', $bindings[1]->getParameter());
 $this->assertSame('Rescue 1', $bindings[1]->getValue());
 ```
 
-### 5. Reset Wye
+## 5. Reset Wye
 
 When you are running many tests that work on the same database connection, it's no good if the setup from one test bleeds into the next. Instead, it is best to reset Wye to its original, clean state before running each test by calling `Wye::reset()`:
 
