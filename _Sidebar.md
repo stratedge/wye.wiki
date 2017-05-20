@@ -1,3 +1,5 @@
+[Home](https://github.com/stratedge/wye/wiki)
+
 1. [Introduction]
     * [Installation]
     * [Basic Usage]
