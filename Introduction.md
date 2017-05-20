@@ -4,7 +4,7 @@ Setup is quick and easy, and the interface is intuitive.
 
 # Installation
 
-Wye is registered with Packagist and can be installed with Composer. Run the following on the command line:
+Wye is registered with [Packagist](https://packagist.org) and can be installed with [Composer](https://getcomposer.org). Run the following on the command line:
 
 ```sh
 composer require --dev stratedge/wye
