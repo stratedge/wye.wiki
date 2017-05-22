@@ -20,6 +20,14 @@
             * [Add Multiple Rows](Defining-Results#add-multiple-rows-1)
     * [Set Last-Insert-ID]
     * [Overrive Row Count]
+3. [Inspecting Execution Info]
+    * [Get Number Of Queries Executed]
+    * [Get All Executed Queries]
+    * [Get Single Executed Query]
+    * [Inspect An Executed Query]
+        * [Get The SQL Statement]
+        * [Get Parameter Bindings]
+
 3. [Todo & Roadmap]
 
 [Introduction]: https://github.com/stratedge/wye/wiki/Introduction
@@ -39,5 +47,13 @@
 [As Indexed Array with Defined Columns]: https://github.com/stratedge/wye/wiki/Defining-Results#as-indexed-array-with-defined-columns
 [Set Last-Insert-ID]: https://github.com/stratedge/wye/wiki/Defining-Results#set-last-insert-id
 [Overrive Row Count]: https://github.com/stratedge/wye/wiki/Defining-Results#overrive-row-count
+
+[Inspecting Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info
+[Get Number Of Queries Executed]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-number-of-queries-executed
+[Get All Executed Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-all-executed-queries
+[Get Single Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-single-executed-query
+[Inspect An Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#inspect-an-executed-query
+[Get The SQL Statement]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-the-sql-statement
+[Get Parameter Bindings]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-parameter-bindings
 
 [Todo & Roadmap]: https://github.com/stratedge/wye/wiki/Todo-&-Roadmap
