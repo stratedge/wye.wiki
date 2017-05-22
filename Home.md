@@ -38,6 +38,22 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock the
     * [Inspect An Executed Query]
         * [Get The SQL Statement]
         * [Get Parameter Bindings]
+4. [Inspecting Bindings]
+    * [BindingCollection Object]
+        * [Array Behavior]
+        * [Has-Parameter]
+        * [Has-Value]
+        * [Has-Value-Like]
+        * [Has-Data-Type]
+        * [Filter-By-Parameter]
+        * [Filter-By-Value]
+        * [Filter-By-Value-Like]
+        * [Filter-By-Data-Type]
+    * [Binding Object]
+        * [Get-Parameter]
+        * [Get-Value]
+        * [Get-Data-Type]
+        * [Is-Data-Type]
 
 3. [Todo & Roadmap]
 
@@ -66,5 +82,22 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock the
 [Inspect An Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#inspect-an-executed-query
 [Get The SQL Statement]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-the-sql-statement
 [Get Parameter Bindings]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-parameter-bindings
+
+[Inspecting Bindings]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings
+[BindingCollection Object]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#bindingcollection-object
+[Array Behavior]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#array-behavior
+[Has-Parameter]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#has-parameter
+[Has-Value]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#has-value
+[Has-Value-Like]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#has-value-like
+[Has-Data-Type]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#has-data-type
+[Filter-By-Parameter]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#filter-by-parameter
+[Filter-By-Value]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#filter-by-value
+[Filter-By-Value-Like]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#filter-by-value-like
+[Filter-By-Data-Type]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#filter-by-data-type
+[Binding Object]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#binding-object
+[Get-Parameter]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#get-parameter
+[Get-Value]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#get-value
+[Get-Data-Type]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#get-data-type
+[Is-Data-Type]: https://github.com/stratedge/wye/wiki/Inspecting-Bindings#is-data-type
 
 [Todo & Roadmap]: https://github.com/stratedge/wye/wiki/Todo-&-Roadmap
