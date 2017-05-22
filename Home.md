@@ -31,24 +31,40 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock the
             * [Add Multiple Rows](Defining-Results#add-multiple-rows-1)
     * [Set Last-Insert-ID]
     * [Overrive Row Count]
+3. [Inspecting Execution Info]
+    * [Get Number Of Queries Executed]
+    * [Get All Executed Queries]
+    * [Get Single Executed Query]
+    * [Inspect An Executed Query]
+        * [Get The SQL Statement]
+        * [Get Parameter Bindings]
+
 3. [Todo & Roadmap]
 
-[Introduction]: Introduction
-[Installation]: Introduction#installation
-[Basic Usage]: Introduction#basic-usage
-[1. Replace Native PDO]: Introduction#1-replace-native-pdo
-[2. Define Query Results]: Introduction#2-define-query-results
-[3. Execute Your Queries]: Introduction#3-execute-your-queries
-[4. Inspect Executed Queries]: Introduction#4-inspect-executed-queries
-[5. Reset Wye]: Introduction#5-reset-wye
+[Introduction]: https://github.com/stratedge/wye/wiki/Introduction
+[Installation]: https://github.com/stratedge/wye/wiki/Introduction#installation
+[Basic Usage]: https://github.com/stratedge/wye/wiki/Introduction#basic-usage
+[1. Replace Native PDO]: https://github.com/stratedge/wye/wiki/Introduction#1-replace-native-pdo
+[2. Define Query Results]: https://github.com/stratedge/wye/wiki/Introduction#2-define-query-results
+[3. Execute Your Queries]: https://github.com/stratedge/wye/wiki/Introduction#3-execute-your-queries
+[4. Inspect Executed Queries]: https://github.com/stratedge/wye/wiki/Introduction#4-inspect-executed-queries
+[5. Reset Wye]: https://github.com/stratedge/wye/wiki/Introduction#5-reset-wye
 
-[Defining Results]: Defining-Results
-[Creating A Result]: Defining-Results#creating-a-result
-[Attaching A Result]: Defining-Results#attaching-a-result
-[Adding Rows To Result]: Defining-Results#adding-rows-to-result
-[As Associative Array]: Defining-Results#as-associative-array
-[As Indexed Array with Defined Columns]: Defining-Results#as-indexed-array-with-defined-columns
-[Set Last-Insert-ID]: Defining-Results#set-last-insert-id
-[Overrive Row Count]: Defining-Results#overrive-row-count
+[Defining Results]: https://github.com/stratedge/wye/wiki/Defining-Results
+[Creating A Result]: https://github.com/stratedge/wye/wiki/Defining-Results#creating-a-result
+[Attaching A Result]: https://github.com/stratedge/wye/wiki/Defining-Results#attaching-a-result
+[Adding Rows To Result]: https://github.com/stratedge/wye/wiki/Defining-Results#adding-rows-to-result
+[As Associative Array]: https://github.com/stratedge/wye/wiki/Defining-Results#as-associative-array
+[As Indexed Array with Defined Columns]: https://github.com/stratedge/wye/wiki/Defining-Results#as-indexed-array-with-defined-columns
+[Set Last-Insert-ID]: https://github.com/stratedge/wye/wiki/Defining-Results#set-last-insert-id
+[Overrive Row Count]: https://github.com/stratedge/wye/wiki/Defining-Results#overrive-row-count
 
-[Todo & Roadmap]: Todo-&-Roadmap
+[Inspecting Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info
+[Get Number Of Queries Executed]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-number-of-queries-executed
+[Get All Executed Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-all-executed-queries
+[Get Single Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-single-executed-query
+[Inspect An Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#inspect-an-executed-query
+[Get The SQL Statement]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-the-sql-statement
+[Get Parameter Bindings]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-parameter-bindings
+
+[Todo & Roadmap]: https://github.com/stratedge/wye/wiki/Todo-&-Roadmap
