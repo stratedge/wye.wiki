@@ -59,7 +59,7 @@ A library that makes unit testing database-driven code in PHP a breeze. Mock the
 [Set Last-Insert-ID]: https://github.com/stratedge/wye/wiki/Defining-Results#set-last-insert-id
 [Overrive Row Count]: https://github.com/stratedge/wye/wiki/Defining-Results#overrive-row-count
 
-[Inspecting Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info
+[Inspecting Execution Info]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info
 [Get Number Of Queries Executed]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-number-of-queries-executed
 [Get All Executed Queries]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-all-executed-queries
 [Get Single Executed Query]: https://github.com/stratedge/wye/wiki/Inspecting-Execution-Info#get-single-executed-query
