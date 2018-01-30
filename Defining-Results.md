@@ -126,7 +126,7 @@ $result->setLastInsertId(54)->attach();
 ```
 
 
-# Overrive Row Count
+# Override Row Count
 
 By default, when `PDO::rowCount()` is called the count of rows that have been defined on the `Result` object will be returned. If you wish to provide a specific number of rows, you can override that value with `Result::setNumRows()`.
 
@@ -137,5 +137,5 @@ $result = Wye::makeResult();
 
 $result->setNumRows(7)->attach();
 
-//PDOStatement::rowCount() will not return 7 for this result
+//PDOStatement::rowCount() will now return 7 for this result
 ```
